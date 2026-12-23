@@ -16,6 +16,7 @@ import common  # shared helpers for all pages (app/common.py)
 
 # Browser tab title and icon; "wide" uses the full screen width.
 st.set_page_config(page_title="Smart factory", page_icon=":material/precision_manufacturing:", layout="wide")
+st.warning("GitHub warns that `PdM_telemetry.csv` is 75.59 MB (recommended maximum: 50 MB). Consider Git LFS for this file.")
 
 # Create the factory clock, toolbox, chat and decision memory on first visit.
 common.init_state()
